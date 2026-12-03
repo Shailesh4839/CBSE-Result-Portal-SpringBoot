@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete Student | CBSE</title>
+    <style>
+        body { font-family: Arial; text-align: center; background: #f4f4f4; padding: 50px; }
+        .box { background: white; padding: 30px; display: inline-block; border-radius: 8px; box-shadow: 0 0 10px #ccc; border-top: 5px solid red; }
+        input { padding: 10px; margin: 10px; width: 250px; border: 1px solid #ccc; }
+        .btn-delete { background: #cc0000; color: white; border: none; cursor: pointer; padding: 10px 20px; font-weight: bold; }
+        .btn-delete:hover { background: #ff0000; }
+        
+        .back-link { display: block; text-align: center; margin-top: 20px; text-decoration: none; color: #003366; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2>Delete Student Record</h2>
+        <p style="color: #666;">Warning: Deleted data cannot be recovered.</p>
+        <form action="Del" method="post">
+            <input type="text" name="roll" placeholder="Enter Roll No to Delete" required>
+            <br>
+            <input type="submit" value="Delete Permanently" class="btn-delete" 
+                   onclick="return confirm('Are you sure you want to delete this?');">
+        </form>
+        <br>
+        <a href="index.html" class="back-link">&#8592; Back to Home</a>
+    </div>
+</body>
+</html>

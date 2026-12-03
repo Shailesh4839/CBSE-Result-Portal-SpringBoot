@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Student | CBSE</title>
+    <style>
+        body { font-family: Arial; background: #f4f4f4; text-align: center; padding: 50px; }
+        .box { background: white; padding: 30px; display: inline-block; border-radius: 8px; box-shadow: 0 0 10px #ccc; width: 400px; }
+        input { padding: 12px; margin: 10px; width: 250px; border: 1px solid #ccc; border-radius: 4px; }
+        
+        .btn-group { 
+            margin-top: 20px; 
+            display: flex; 
+            justify-content: center; 
+            gap: 10px; 
+        }
+        
+        .btn-fetch { 
+            background: #003366; 
+            color: white; 
+            border: none; 
+            cursor: pointer; 
+            padding: 12px 20px; 
+            border-radius: 4px; 
+            font-weight: bold;
+            font-size: 14px;
+        }    
+        .btn-fetch:hover { background: #002244; }
+     
+        .back-link { display: block; text-align: center; margin-top: 20px; text-decoration: none; color: #003366; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h2 style="color: #003366; margin-top: 0;">Update Student Marks</h2>
+        <p style="font-size: 14px; color: #666;">Enter Roll Number to fetch details</p>
+        <form action="fetchUpdate" method="get">
+            <input type="text" name="roll" placeholder="Roll No (e.g. 101)" required>
+            <br>
+            <div class="btn-group">
+                <button type="submit" class="btn-fetch">Fetch Details</button>
+            </div>
+        </form>
+        <br>
+        <a href="index.html" class="back-link">&#8592; Back to Home</a>
+    </div>
+
+</body>
+</html>

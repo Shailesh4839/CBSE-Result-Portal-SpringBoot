@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Student Details | CBSE</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f0f2f5; margin: 0; }
+        .header { background: #003366; color: white; padding: 25px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+        
+        .container { width: 480px; margin: 30px auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
+        h2 { text-align: center; color: #003366; margin-bottom: 25px; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        
+        label { display: block; margin-top: 15px; font-weight: 600; color: #444; font-size: 14px; }
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 15px;
+        }
+        input:focus { border-color: #003366; outline: none; background: #f9f9f9; }
+
+        .marks-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 10px; }
+        
+        .btn-submit {
+            background: #003366;
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 17px;
+            margin-top: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn-submit:hover { background: #0055aa; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+        
+        .back-link { display: block; text-align: center; margin-top: 20px; text-decoration: none; color: #003366; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>CENTRAL BOARD OF SECONDARY EDUCATION</h1>
+    </div>
+
+    <div class="container">
+        <h2>Student Entry Form</h2>
+      <form action="saveData" method="post">
+            <label>Roll Number:</label>
+            <input type="text" name="roll" placeholder="Enter Roll No (e.g. 101)" required>
+
+            <label>Student Name:</label>
+            <input type="text" name="name" placeholder="Enter Full Name" required>
+
+            <div class="marks-grid">
+                <div>
+                    <label>Date of Birth:</label>
+                    <input type="date" name="dob" required>
+                </div>
+                <div>
+                    <label>Class:</label>
+                    <input type="text" name="class" placeholder="e.g. 10th" required>
+                </div>
+            </div>
+
+            <h4 style="margin-top: 30px; color: #666; border-bottom: 1px dashed #ccc; padding-bottom: 5px;">Subject Marks (Out of 100)</h4>
+
+            <div class="marks-grid">
+                <div>
+                    <label>English:</label>
+                    <input type="number" name="english" max="100" min="0" placeholder="0-100" required>
+                </div>
+                <div>
+                    <label>Maths:</label>
+                    <input type="number" name="maths" max="100" min="0" placeholder="0-100" required>
+                </div>
+                <div>
+                    <label>Hindi:</label>
+                    <input type="number" name="hindi" max="100" min="0" placeholder="0-100" required>
+                </div>
+                <div>
+                    <label>Arts:</label>
+                    <input type="number" name="arts" max="100" min="0" placeholder="0-100" required>
+                </div>
+            </div>
+
+            <input type="submit" value="Save Student Record" class="btn-submit">
+        </form>
+
+            <a href="index.html" class="back-link">&#8592; Back to Home</a>
+    </div>
+
+</body>
+</html>
